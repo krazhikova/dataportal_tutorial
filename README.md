@@ -1,5 +1,5 @@
 ## Brief Guide to Using the PMD DataPortal
-**Authors:** Alexander Straumal, Marina Shakiba, Juliane Schleifer, Marian Bruns, Michael Luke
+**Authors:** Alexander Straumal, Marina Shakiba, Juliane Schleifer, Marian Bruns, Michael Luke, Kseniia Razhikova
 
 **Creation Date:** 25-03-19
 
@@ -7,7 +7,7 @@
 
 **Contact:** [info@material-digital.de](mailto:info@material-digital.de)
 
-Hello MaterialNeutral3 Projects,
+Hello MaterialNeutral Projects,
 
 The PMD Data Portal serves the sustainable storage of your project data. Here you will find a brief guide that shows how you can utilize the key functions of the PMD Data Portal. This is explained through 3 user stories. User Story 1 demonstrates how to search for data and explore the Data Portal. User Story 2 is dedicated to consuming or downloading datasets. User Story 3 focuses on how to deposit your own datasets in the Data Portal. Additionally, example formats for data storage are provided. Beyond these simple user stories, the Data Portal offers many additional features to generate semantic descriptions and knowledge graphs of your data, as well as to store them in RDF format in a Fuseki triple store. If you are interested in this, please feel free to contact us directly or utilize the offered web meetings (dates will be arranged). Good luck with using the PMD Data Portal.
 
